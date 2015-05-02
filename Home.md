@@ -8,4 +8,6 @@ YTDT is written and maintained by [Bernhard Rieder](http://rieder.polsys.net), A
 
 ### Installation
 
-Go to the [Google API Console](https://code.google.com/apis/console) and create an API key (APIs & auth => credentials => create new key => server key, leave IP list empty). Rename config_sample.php to config.php and paste the API key into the appropriate place. Copy all of the files into folder on your web server (needs to be able to execute PHP) and create a folder called "data" that the script can write to. That's it. 
+* Go to the [Google API Console](https://code.google.com/apis/console) and create an API key (APIs & auth => credentials => create new key => server key, leave IP list empty).
+* Rename config_sample.php to config.php and paste the API key into the appropriate place.
+* Copy all of the files into folder on your web server (needs to be able to execute PHP) and create a folder called "data" that the script can write to. That's it. 
